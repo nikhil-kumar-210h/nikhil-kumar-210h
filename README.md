@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/KAGGLE-Notebooks_%26_Certs-0284C7?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Profile" />
   </a>
   &nbsp;
-  <a href="https://github.com/nikhilkumar210h-debug?tab=repositories">
+  <a href="https://github.com/nikhil-kumar-210h?tab=repositories">
     <img src="https://img.shields.io/badge/GITHUB-All_Repositories-1E293B?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Repos" />
   </a>
   &nbsp;
@@ -240,18 +240,14 @@
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikhilkumar210h-debug/nikhilkumar210h-debug/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nikhilkumar210h-debug/nikhilkumar210h-debug/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/nikhilkumar210h-debug/nikhilkumar210h-debug/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
-</picture>
+<a href="https://github.com/nikhil-kumar-210h?tab=repositories">View GitHub repositories</a>
 
 <br /><br />
 
 **Understand the fundamentals · Build real projects · Evaluate honestly**
 
 <p>
-  <a href="https://github.com/nikhilkumar210h-debug">GitHub</a> &nbsp;•&nbsp;
+  <a href="https://github.com/nikhil-kumar-210h">GitHub</a> &nbsp;•&nbsp;
   <a href="https://www.kaggle.com/nikhilkumar210h">Kaggle</a> &nbsp;•&nbsp;
   <a href="mailto:nikhilkumar45374@gmail.com">nikhilkumar45374@gmail.com</a>
 </p>
