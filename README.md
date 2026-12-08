@@ -97,7 +97,7 @@
         <img src="https://img.shields.io/badge/Linear_Algebra-0F172A?style=flat-square" alt="Linear Algebra" />
         <img src="https://img.shields.io/badge/Calculus-0F172A?style=flat-square" alt="Calculus" />
         <img src="https://img.shields.io/badge/Statistics-0F172A?style=flat-square" alt="Statistics" />
-        />
+      
       </p>
       <ul>
         <li>Matrix Decomposition (EVD / SVD)</li>
@@ -122,7 +122,7 @@
         <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
         <img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=38BDF8" alt="NumPy" />
         <img src="https://img.shields.io/badge/Linear_Algebra-0F172A?style=flat-square" alt="Linear Algebra" />
-        />
+      
       </p>
       <p>Built a reusable <code>CustomPCA</code> engine from scratch in pure NumPy on <strong>Fashion-MNIST (60k × 784)</strong>. Achieved <strong>89% dimensionality reduction</strong> (84 components for 90% variance) and proved EVD runs <strong>~6.5× faster</strong> than SVD when <em>n ≫ d</em>.</p>
       <a href="https://github.com/nikhil-kumar-210h/pca-evd-svd-engine">
