@@ -125,7 +125,7 @@
         <img src="https://img.shields.io/badge/Scikit--Learn-0F172A?style=flat-square&logo=scikit-learn&logoColor=38BDF8" alt="Scikit-Learn" />
       </p>
       <p>Built a reusable <code>CustomPCA</code> engine from scratch in pure NumPy on <strong>Fashion-MNIST (60k × 784)</strong>. Achieved <strong>89% dimensionality reduction</strong> (84 components for 90% variance) and proved EVD runs <strong>~6.5× faster</strong> than SVD when <em>n ≫ d</em>.</p>
-      <a href="https://github.com/nikhilkumar210h-debug/pca-evd-svd-engine">
+      <a href="https://github.com/nikhil-kumar-210h/pca-evd-svd-engine">
         <img src="https://img.shields.io/badge/EXPLORE_PROJECT_%E2%86%97-4F46E5?style=for-the-badge" alt="View PCA Engine" />
       </a>
     </td>
@@ -138,7 +138,7 @@
         <img src="https://img.shields.io/badge/Seaborn-0F172A?style=flat-square" alt="Seaborn" />
       </p>
       <p>End-to-end commercial analysis of <strong>2,500+ D2C orders</strong> across 5 categories and 8 cities. Cleaned corrupted entries, engineered net profit/loss margins, and uncovered high-return revenue leaks.</p>
-      <a href="https://github.com/nikhilkumar210h-debug/data-analysis-urbancart_order_data">
+      <a href="https://github.com/nikhil-kumar-210h/data-analysis-urbancart_order_data">
         <img src="https://img.shields.io/badge/EXPLORE_PROJECT_%E2%86%97-0284C7?style=for-the-badge" alt="View UrbanCart" />
       </a>
     </td>
@@ -153,7 +153,7 @@
         <img src="https://img.shields.io/badge/Pillow-0F172A?style=flat-square" alt="Pillow" />
       </p>
       <p>Implemented core image processing kernels from scratch using pure matrix math—featuring grayscale transforms, brightness scaling, convolution blur, sharpening, and Sobel edge detection.</p>
-      <a href="https://github.com/nikhilkumar210h-debug/image-processing-pipeline">
+      <a href="https://github.com/nikhil-kumar-210h/image-processing-pipeline">
         <img src="https://img.shields.io/badge/EXPLORE_PROJECT_%E2%86%97-0284C7?style=for-the-badge" alt="View Image Pipeline" />
       </a>
     </td>
@@ -166,7 +166,7 @@
         <img src="https://img.shields.io/badge/ETL-0F172A?style=flat-square" alt="ETL" />
       </p>
       <p>Parsed and standardized messy Smartprix &amp; Samsung smartphone hardware listings. Resolved missing specs, normalized units, and distilled <strong>1,028 raw records into 610 analysis-ready rows</strong>.</p>
-      <a href="https://github.com/nikhilkumar210h-debug/smartprix-smartphone-data-scraping">
+      <a href="https://github.com/nikhil-kumar-210h/smartprix-smartphone-data-scraping">
         <img src="https://img.shields.io/badge/EXPLORE_PROJECT_%E2%86%97-0284C7?style=for-the-badge" alt="View Smartprix" />
       </a>
     </td>
